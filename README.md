@@ -1,115 +1,162 @@
-<!-- Professional GitHub profile: https://github.com/anuragsrgp -->
+<!-- Profile README | https://github.com/anuragsrgp -->
 
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Anurag Srivastava — Full Stack .NET Developer and Generative AI enthusiast" width="100%" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Anurag Srivastava | Full Stack .NET Developer | Generative AI and LLMs" />
+  <br/>
+  <a href="https://github.com/anuragsrgp?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-2563eb?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/anuragsrgp?tab=followers"><img src="https://img.shields.io/github/followers/anuragsrgp?style=for-the-badge&logo=github&label=Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=anuragsrgp&style=for-the-badge&color=6d5dfc&label=PROFILE+VIEWS" />
 </div>
 
-<div align="center">
+<h2 align="center">ANURAG KUMAR SRIVASTAVA</h2>
+<h3 align="center">Full Stack .NET Developer | Generative AI &amp; LLM Enthusiast | Researcher</h3>
+<p align="center">Building scalable web applications, AI-powered solutions and practical software products.</p>
 
-# Anurag Kumar Srivastava
-
-### Full Stack .NET Developer | Generative AI & LLM Enthusiast | Researcher
-
-Building practical software at the intersection of **.NET, React, Python and Generative AI**.
-
-[![GitHub followers](https://img.shields.io/github/followers/anuragsrgp?style=flat-square&label=Followers)](https://github.com/anuragsrgp?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=anuragsrgp&style=flat-square)](https://github.com/anuragsrgp)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLMs-0F766E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white" />
+</p>
 
 ---
 
-## 👋 About Me
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I am a software developer focused on full-stack engineering and the practical application of AI. I enjoy designing reliable backend services, building clean user interfaces and exploring how Large Language Models can improve real-world workflows.
+## 👨‍💻 About Me
 
-- 💻 **Development:** C#, .NET, ASP.NET Core, REST APIs and React.
-- 🤖 **AI focus:** Generative AI, LLMs, prompt engineering and AI-powered applications.
-- 🐍 **Applied technologies:** Python, SQL Server, JavaScript and cloud technologies.
-- 🔬 **Research:** 8 Scopus-indexed research publications (publication records/DOIs can be added below).
-- 🎓 **Education:** M.Tech in Computer Science and Engineering.
+Software developer focused on full-stack engineering and applied AI. I build backend services, web interfaces and AI-enabled workflows.
 
-**Current direction:** Full-stack .NET engineering + Generative AI + LLM application development.
+- **3+ years** of IT experience
+- .NET backend and full-stack development
+- Generative AI, LLMs and prompt engineering
+- Python-based AI experimentation
+- M.Tech in Computer Science & Engineering
 
-## 🛠️ Technology Stack
+### 🎯 Current Focus
 
-### Backend & Programming
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+- Generative AI & LLM applications
+- ASP.NET Core + React solutions
+- AI-assisted software testing
+- Practical AI integration and automation
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+### 🎓 Education
 
-### Database, Cloud & Developer Tools
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+**M.Tech — Computer Science & Engineering**  
+AKTU, Lucknow | 2023–2025 | 86.39%
 
-### Generative AI & LLM
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/Large_Language_Models-0A66C2?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6A5ACD?style=for-the-badge)
+**B.Tech — Computer Science & Engineering**  
+GL Bajaj Institute of Technology & Management | 2020–2023
+
+**Diploma — Computer Science & Engineering**  
+Government Polytechnic | 2017–2020  
+Gold Medallist
+
+</td>
+<td width="50%" valign="top">
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Technology |
-|---|---|---|
-| [AI QA Agent](https://github.com/anuragsrgp/AI-QA-Agent) | Generates AI-assisted test cases from requirement documents, manages test cases and supports Excel export. | .NET 8, React, Ollama, Gemma |
-| [AI Research Publication Verification System](https://github.com/anuragsrgp/AI-Research-Publication-Verification-System) | Research-focused project for publication verification. | AI / Research |
-| [IntelliResumeAI](https://github.com/anuragsrgp/IntelliResumeAI) | AI-oriented resume project. | Explore repository |
+### [AI QA Testing Agent](https://github.com/anuragsrgp/AI-QA-Agent)
+AI-assisted test case generation from requirement documents, test case management and Excel export.
 
-## 🏅 Certifications & Professional Learning
+**.NET 8** · **React** · **Ollama** · **Gemma 3:1B**
 
-- **Google Generative AI Leader** — Completed the learning program; add the credential URL here when available.
-- **Claude Certified Associate** — Certificate earned; add the public credential URL here when available.
-- **Google Cloud Digital Leader** — Cloud learning and labs; certification status should be confirmed before listing as earned.
+### [AI Research Publication Verification System](https://github.com/anuragsrgp/AI-Research-Publication-Verification-System)
+A research-oriented project focused on publication verification.
 
-I am continuously strengthening my knowledge of LLM fundamentals, prompt engineering, model capabilities and the development of AI-enabled applications.
+**AI** · **Research**
 
-## 🔬 Research & Academic Profile
+### [IntelliResumeAI](https://github.com/anuragsrgp/IntelliResumeAI)
+An AI-oriented resume project.
 
-- **Research output:** 8 Scopus-indexed research publications.
-- **Academic qualification:** M.Tech in Computer Science and Engineering.
-- **Research domains:** Artificial Intelligence, Machine Learning, intelligent systems, Generative AI and technology-enabled performance analysis.
+**AI** · **Application Development**
 
-**Selected research themes**
-- AI-driven performance management and employee motivation in Indian IT firms.
-- Green HRM, social media engagement and environmental performance.
-- Image-processing-based intelligent robotic face-recognition systems.
+### [CFS User Directory](https://github.com/anuragsrgp/CFS-User-Directory)
+User directory application project.
 
-*The themes above describe areas previously explored. Individual paper titles, author order, journal/conference details, Scopus records and DOI links will be added only after verification.*
+**.NET** · **React**
 
-## 📈 GitHub Overview
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anuragsrgp&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragsrgp&layout=compact&hide_border=true" alt="Most used languages" />
-</div>
+## 🔬 Research & Publications
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=anuragsrgp&hide_border=true" alt="GitHub contribution streak" />
-</div>
+### 8 Scopus-indexed research publications
 
-## 🤝 Connect & Explore
+Research interests and themes include:
 
-- **GitHub:** [github.com/anuragsrgp](https://github.com/anuragsrgp)
-- **Repositories:** [Explore my projects](https://github.com/anuragsrgp?tab=repositories)
+- AI-driven performance management and employee motivation in Indian IT firms
+- Green HRM, social media engagement and environmental performance
+- Image-processing-based intelligent robotic face recognition
+- Artificial Intelligence and Machine Learning applications
+
+**Academic interests:** Generative AI · Machine Learning · Intelligent Systems · Applied AI
+
+*Publication titles, co-authors, venues and DOI links will be listed after checking the original records.*
+
+</td>
+<td width="50%" valign="top">
+
+## 🏅 Certifications & Learning
+
+- **Google Generative AI Leader** — learning program completed
+- **Claude Certified Associate** — certificate shared
+- **Google Cloud Digital Leader** — training and hands-on labs
+
+*Credential links and exact certificate titles can be added after verification. Training completion is not presented as an exam certification.*
+
+## 🧠 AI & Development Interests
+
+- Transformer and LLM fundamentals
+- Prompt engineering and model evaluation
+- Gemini, Claude and open-source models
+- Retrieval-augmented generation (RAG)
+- AI integration with ASP.NET Core and Python
+
+</td>
+</tr>
+</table>
 
 ---
 
+## 🧰 Technology Toolkit
+
+| Area | Technologies |
+|---|---|
+| Backend | C#, .NET, ASP.NET Core, MVC, Web API, Entity Framework, LINQ |
+| Frontend | React, Angular, JavaScript, HTML5, CSS3, Bootstrap |
+| Programming | C#, Python, JavaScript |
+| Databases | SQL Server, Oracle, SQLite |
+| AI / LLM | Generative AI, LLM concepts, Prompt Engineering, Ollama, Gemini, Claude |
+| Cloud & Tools | Microsoft Azure, Git, GitHub, Postman, Visual Studio |
+
+## 📊 GitHub Analytics
+
 <div align="center">
-
-**Learn continuously · Build thoughtfully · Apply AI meaningfully**
-
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=anuragsrgp&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragsrgp&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </div>
+
+<div align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=anuragsrgp&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+## 🤝 Connect
+
+<p align="center">
+  <a href="https://github.com/anuragsrgp"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/anuragsrgp?tab=repositories"><img src="https://img.shields.io/badge/Projects-Repositories-2563EB?style=for-the-badge&logo=github" /></a>
+</p>
+
+<p align="center"><i>Learn continuously. Build thoughtfully. Apply AI meaningfully.</i></p>
