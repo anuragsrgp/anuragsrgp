@@ -1,6 +1,10 @@
 <!-- Professional GitHub profile: https://github.com/anuragsrgp -->
 
 <div align="center">
+  <img src="assets/profile-banner.svg" alt="Anurag Srivastava — Full Stack .NET Developer and Generative AI enthusiast" width="100%" />
+</div>
+
+<div align="center">
 
 # Anurag Kumar Srivastava
 
@@ -67,18 +71,24 @@ I am a software developer focused on full-stack engineering and the practical ap
 
 ## 🏅 Certifications & Professional Learning
 
-- **Google Generative AI Leader** — Course completed.
-- **Claude Certified Associate** — Certificate earned.
+- **Google Generative AI Leader** — Completed the learning program; add the credential URL here when available.
+- **Claude Certified Associate** — Certificate earned; add the public credential URL here when available.
+- **Google Cloud Digital Leader** — Cloud learning and labs; certification status should be confirmed before listing as earned.
 
 I am continuously strengthening my knowledge of LLM fundamentals, prompt engineering, model capabilities and the development of AI-enabled applications.
 
 ## 🔬 Research & Academic Profile
 
-- **Research publications:** 8 Scopus-indexed papers.
-- **Areas of interest:** Artificial Intelligence, Machine Learning, Generative AI, intelligent systems and technology-enabled performance analysis.
-- **Qualification:** M.Tech in Computer Science and Engineering.
+- **Research output:** 8 Scopus-indexed research publications.
+- **Academic qualification:** M.Tech in Computer Science and Engineering.
+- **Research domains:** Artificial Intelligence, Machine Learning, intelligent systems, Generative AI and technology-enabled performance analysis.
 
-*Publication titles, author details, journal/conference names and DOI links should be added here from the verified publication records.*
+**Selected research themes**
+- AI-driven performance management and employee motivation in Indian IT firms.
+- Green HRM, social media engagement and environmental performance.
+- Image-processing-based intelligent robotic face-recognition systems.
+
+*The themes above describe areas previously explored. Individual paper titles, author order, journal/conference details, Scopus records and DOI links will be added only after verification.*
 
 ## 📈 GitHub Overview
 
